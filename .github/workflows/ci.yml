@@ -37,7 +37,7 @@ jobs:
         uses: actions/checkout@v7
 
       - name: Install Babashka
-        uses: DeLaGuardo/setup-clojure@13
+        uses: DeLaGuardo/setup-clojure@904f30e4c15ed93873427f018aac3de830a2f04a # 13.8.0
         with:
           bb: latest
 
