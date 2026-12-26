@@ -34,15 +34,15 @@ jobs:
     timeout-minutes: 20
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Install Babashka
-        uses: DeLaGuardo/setup-clojure@13.0
+        uses: DeLaGuardo/setup-clojure@13
         with:
           bb: latest
 
       - name: Cache cargo
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           # ~/.cargo/git is cacheable again: with no token rewritten into the
           # checkouts' remote URLs, there is nothing secret to persist.
