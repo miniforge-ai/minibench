@@ -36,8 +36,8 @@ The pin adds these rules:
 1. `096af8d` is on standards `main`.
 2. Every path into `standards/miniforge` that this repository names and that exists
    at `6b30759` still exists at `096af8d`.
-3. CI on this pull request. The local pre-commit hook did not run, because
-   Babashka is not installed where the change was made.
+3. CI on this pull request. `bb pre-commit` did not run before
+   the commit, because Babashka is not installed where the change was made.
 
 ## Deployment Plan
 
